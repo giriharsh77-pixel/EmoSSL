@@ -1,0 +1,18 @@
+RAVDESS | actor split | 5 folds,Paper (reported),Paper model (re-impl.),Ours: frozen (selected),Ours: fine-tuned (selected)
+Accuracy (%),75.62,48.88 ± 7.28,79.88 ± 5.30,70.33 ± 7.93
+Unweighted accuracy / UAR (%),not reported,47.66 ± 7.24,80.09 ± 5.18,69.31 ± 8.30
+Macro F1 (%),not reported,47.16 ± 7.78,79.75 ± 5.07,68.95 ± 8.68
+Weighted F1 (%),not reported,48.15 ± 7.71,79.82 ± 5.12,69.64 ± 8.38
+Macro precision (%),not reported,50.45 ± 5.80,80.35 ± 5.12,71.65 ± 8.31
+Macro recall (%),not reported,47.66 ± 7.24,80.09 ± 5.18,69.31 ± 8.30
+Cohen's kappa,not reported,0.412 ± 0.084,0.769 ± 0.061,0.659 ± 0.091
+Matthews corr. coef. (MCC),not reported,0.415 ± 0.083,0.771 ± 0.061,0.663 ± 0.090
+Δ accuracy vs paper (pp),—,-26.74,+4.26,-5.29
+"Δ accuracy vs re-impl. (pp, paired)",—,—,+31.00,+21.45
+Folds better than re-impl.,—,—,5/5,5/5
+Wilcoxon p vs re-impl.,—,—,0.0625,0.0625
+"Validation UAR (selection, %)",—,55.00,85.42,74.90
+Total parameters (M),not reported,1.36,317.05,94.78
+Trainable parameters (M),not reported,1.36,1.59,42.93
+Train time per fold (min),not reported,1.1,0.4,5.4
+Variant,Andayani et al. 2022,Paper baseline (re-implemented): MFCC LSTM-Transformer,"frozen wavlm-large, mean+std pool, 3-seed ens.","fine-tuned wavlm-base-plus, LP-FT, top-6 layers"

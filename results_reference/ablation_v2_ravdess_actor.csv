@@ -1,0 +1,9 @@
+Family,Variant,Validation UAR (%),Test accuracy (%),Test UAR (%),Test macro F1 (%),Cohen's kappa,Δ acc vs re-impl. (pp),Folds better,Selected
+fine-tuned,"fine-tuned wavlm-base-plus, LP-FT, top-6 layers",74.9,70.33,69.31,68.95,0.659,21.45,5/5,yes
+fine-tuned,fine-tuned wavlm-base-plus,73.12,70.2,69.16,68.88,0.658,21.32,5/5,
+fine-tuned,"fine-tuned wavlm-base-plus, LP-FT, top-4 layers",69.48,60.98,60.17,59.86,0.552,12.1,5/5,
+frozen,"frozen wavlm-large, mean+std pool, 3-seed ens.",85.42,79.88,80.09,79.75,0.769,31.0,5/5,yes
+frozen,"frozen wavlm-large, mean pool, 3-seed ens.",85.31,80.8,80.55,80.68,0.78,31.92,5/5,
+frozen,"frozen wavlm-base-plus, mean+std pool, 3-seed ens.",82.08,76.15,76.02,75.71,0.726,27.27,5/5,
+frozen,frozen wavlm-base-plus + head,81.98,75.02,75.23,74.81,0.714,26.13,5/5,
+frozen,"frozen wavlm-base-plus, mean pool, 3-seed ens.",81.67,76.1,76.06,75.8,0.726,27.22,5/5,

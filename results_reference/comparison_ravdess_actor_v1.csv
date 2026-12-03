@@ -1,0 +1,16 @@
+RAVDESS | actor split | 5 folds × 1 seed(s),Paper (reported),Paper model (re-impl.),Ours: frozen wavlm-base-plus,Ours: fine-tuned wavlm-base-plus
+Accuracy (%),75.62,48.88 ± 7.28,75.02 ± 6.75,70.20 ± 5.15
+Unweighted accuracy / UAR (%),not reported,47.66 ± 7.24,75.23 ± 6.36,69.16 ± 5.41
+Macro F1 (%),not reported,47.16 ± 7.78,74.81 ± 7.00,68.88 ± 5.80
+Weighted F1 (%),not reported,48.15 ± 7.71,74.93 ± 7.10,69.66 ± 5.62
+Macro precision (%),not reported,50.45 ± 5.80,77.87 ± 7.13,74.01 ± 4.40
+Macro recall (%),not reported,47.66 ± 7.24,75.23 ± 6.36,69.16 ± 5.41
+Cohen's kappa,not reported,0.412 ± 0.084,0.714 ± 0.077,0.658 ± 0.059
+Matthews corr. coef. (MCC),not reported,0.415 ± 0.083,0.719 ± 0.075,0.664 ± 0.057
+Δ accuracy vs paper (pp),—,-26.74,-0.60,-5.42
+"Δ accuracy vs re-impl. (pp, paired)",—,—,+26.13,+21.32
+Folds better than re-impl.,—,—,5/5,5/5
+Wilcoxon p vs re-impl.,—,—,0.0625,0.0625
+Total parameters (M),not reported,1.36,94.58,94.58
+Trainable parameters (M),not reported,1.36,0.20,90.38
+Train time per fold (min),not reported,1.1,0.2,3.4
